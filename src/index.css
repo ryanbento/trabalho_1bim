@@ -1,0 +1,39 @@
+:root {
+  --bg: #fff;
+  --text: #000;
+  --border: #ccc;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: black;
+}
+
+#root {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.card {
+  border: 1px solid black;
+  padding: 10px;
+  margin: 10px;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
